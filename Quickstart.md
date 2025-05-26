@@ -87,6 +87,6 @@ To make your app available in Mage’s search bar, add its scheme to `registry.j
 
 ---
 
-## ✅ All Set!
+## All Set!
 
 Your app is now ready! Try launching Mage and search for `example` — your app should appear in the search bar.
