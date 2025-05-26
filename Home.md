@@ -4,7 +4,7 @@
 
 **Mage** is a lightweight, fast, and modern application launcher for Windows, inspired by [Raycast](https://raycast.com). Built with **Electron**, **Vite**, and **Vue 3**, Mage provides a sleek user interface, custom applications, live activities, and a developer-friendly SDK. It empowers users to perform tasks efficiently, treating every action as a "spell" cast by the user, the "magician."
 
-## Quickstart
+## Downloading Mage
 
 To start creating plugins using Mage, please follow theese steps:
 
