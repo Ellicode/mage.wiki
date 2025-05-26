@@ -1,6 +1,6 @@
 
-![Ad-logo](https://github.com/user-attachments/assets/5bbd570a-a842-40d4-9fd6-4b01fbe8555b)
 
+![wiki-logo](https://github.com/user-attachments/assets/46cccc90-e210-4477-a910-ac34ac66eaf6)
 
 # Welcome to the Mage SDK Wiki
 
